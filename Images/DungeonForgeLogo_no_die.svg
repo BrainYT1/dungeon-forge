@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Dungeon Forge logo</title>
+  <desc id="desc">A solid red anvil wrapped in sweeping flame-like ribbons, with four-point sparks. No die and no text.</desc>
+
+  <g fill="#F20D26">
+    <!-- Upper open flame ribbons -->
+    <path d="M242 365
+      C267 311 335 273 409 240
+      C471 212 509 170 500 120
+      C542 151 555 190 532 222
+      C574 200 594 177 585 153
+      C625 196 603 233 559 257
+      C637 270 700 312 755 365
+      L645 365
+      C588 333 523 326 460 338
+      C392 350 329 366 285 382
+      C265 377 250 371 242 365 Z"/>
+    <path d="M272 363 C302 320 354 293 401 273
+      C367 302 346 331 338 363 Z"/>
+
+    <!-- Upper sparkles -->
+    <path d="M386 170 L399 196 L425 208 L399 220 L386 246
+      L374 220 L348 208 L374 196 Z"/>
+    <path d="M760 291 L771 315 L795 326 L771 337
+      L760 361 L749 337 L725 326 L749 315 Z"/>
+
+    <!-- Recognizable anvil: broad flat horn/face, tapered waist, sturdy base -->
+    <path d="M74 386
+      L950 386
+      L900 432
+      C868 462 824 480 769 496
+      L701 516
+      C668 526 651 550 645 583
+      L631 666
+      L720 666
+      L761 724
+      L263 724
+      L304 666
+      L397 666
+      L385 585
+      C380 550 363 526 330 513
+      L185 457
+      C143 441 106 416 74 386 Z"/>
+
+    <!-- Lower open swirl on the left -->
+    <path d="M190 752
+      C147 784 151 825 207 853
+      C280 890 386 886 480 860
+      C417 901 319 918 237 896
+      C164 876 125 842 145 805
+      C155 785 173 766 190 752 Z"/>
+
+    <!-- Lower right sweeping flame ribbon, kept clear of the anvil base -->
+    <path d="M827 744
+      C878 770 891 803 867 831
+      C846 854 809 873 769 885
+      C817 854 840 831 828 811
+      C818 795 794 784 771 781
+      C794 764 812 752 827 744 Z"/>
+
+    <!-- Bottom tapered energy trail -->
+    <path d="M431 910
+      C524 920 631 902 704 873
+      C659 914 595 934 524 936
+      L559 951
+      L484 970
+      L511 940 Z"/>
+
+    <!-- Lower sparks -->
+    <path d="M270 766 L280 788 L302 798 L280 808
+      L270 830 L260 808 L238 798 L260 788 Z"/>
+    <path d="M802 761 L812 783 L834 793 L812 803
+      L802 825 L792 803 L770 793 L792 783 Z"/>
+  </g>
+</svg>
