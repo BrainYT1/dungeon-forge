@@ -34,7 +34,7 @@
                 <h5>Find and Create Your Adventures</h5>
             </div>
 
-            <div class="button-alignment"><p>+ Create Character</p></div>
+            <div class="button-alignment"><a href="Creators/character_creator.html">+ Create Character</a></div>
         </section>
 
         <section>
@@ -45,7 +45,7 @@
                 <input class="search-bar" placeholder="Search characters… (example only)">
 
                 <div class="primary-filters">
-                    <select class="character-sort">
+                    <select class="sort">
                         <option value="a-z">
                             A-Z
                         </option>
@@ -80,7 +80,7 @@
                         <summary>☰ Filters</summary>
                         <ul>
                             <li>
-                                <select class="character-sort">
+                                <select class="sort">
                                     <option value="a-z">
                                         A-Z
                                     </option>
@@ -114,8 +114,71 @@
         <p>2 of 2 character (Example)</p>
 
         <section class="results">
-            <article>
-                
+
+            <!-- Uses filters in class to so you can sort the entries without javascript -->
+            <article class="catalog-item entry card filter-class-fighter filter-species-human 
+            filter-edition-5.5e filter-level-1" data-status="Active" style="--alpha-order: 1;">
+                <input class="visually-hidden hide-card-toggle" id="hide-character-fighter-man" type="checkbox"/>
+
+                <div class="entry-header">
+                    <h3 class="entry-icon">F</h3>
+
+                    <div class="entry-name">
+                        <h4>Fighter Man</h4>
+                        <span>Matt</span>
+                    </div>
+
+                    <p>Level 1</p>
+                </div>
+
+                <div class="entry-chips">
+                    <span class="entry-chip">Fighter 1</span>
+                    <span class="entry-chip">Human</span>
+                    <span class="entry-chip">5.5e</span>
+                </div>
+
+                <img src="Images/Divider.svg" alt="">
+
+                <div class="entry-actions">
+                    <a href="Entries/characters_fighter_man.html">Open Sheet</a>
+                    <a href="Creators/character_creator_fighter_man.html">Edit Build</a>
+                    <label class="delete-button" for="hide-character-fighter-man" title="Hide this entry until the page is reloaded">
+                        Delete Character
+                    </label>
+                </div>
+            </article>
+
+            <!-- Uses filters in class to so you can sort the entries without javascript -->
+            <article class="catalog-item entry card filter-class-wizard filter-species-elf 
+            filter-edition-mixed filter-level-4" data-status="Archived" style="--alpha-order: 2;">
+                <input class="visually-hidden hide-card-toggle" id="hide-character-liraenor" type="checkbox"/>
+
+                <div class="entry-header">
+                    <h3 class="entry-icon">L</h3>
+
+                    <div class="entry-name">
+                        <h4>Liraenor Aethwynd</h4>
+                        <span>Josh</span>
+                    </div>
+
+                    <p>Level 4</p>
+                </div>
+
+                <div class="entry-chips">
+                    <span class="entry-chip">Wizard 4</span>
+                    <span class="entry-chip">Elf</span>
+                    <span class="entry-chip">Mixed</span>
+                </div>
+
+                <img src="Images/Divider.svg" alt="">
+
+                <div class="entry-actions">
+                    <a href="Entries/characters_lireanor.html">Open Sheet</a>
+                    <a href="Creators/character_creator_liraenor.html">Edit Build</a>
+                    <label class="delete-button" for="hide-character-liraenor" title="Hide this entry until the page is reloaded">
+                        Delete Character
+                    </label>
+                </div>
             </article>
         </section>
     </main>
