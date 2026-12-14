@@ -40,7 +40,6 @@ header {
 }
 
 nav ul {
-    padding: var(--large-gap, 1rem);
     display: flex;
     align-items: center;
     gap: var(--large-gap, 1rem);
