@@ -44,6 +44,9 @@
     --warm-grey-600: #5A4D44;
     --warm-grey-700: #3A2F28;
 
+    /* focus */
+    --focus: #2648F5;
+
     /* Spacing */
     --medium-space: 0.5rem;
     --large-space:1rem;
@@ -51,5 +54,6 @@
     /* Shape */
     --small-radius: .5rem;
     --base-radius: 1rem;
+    --large-radius: 1.5rem;
     --circle: 360px
 }
